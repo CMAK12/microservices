@@ -1,0 +1,8 @@
+receiver:
+  image: "receiver:latest"
+  port: 8080
+  replicas: 1
+
+compressor:
+    image: "compressor:latest"
+    replicas: 3
